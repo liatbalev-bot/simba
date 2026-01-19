@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>חוגגים 50 בכרמים באר שבע</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Assistant', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .luxury-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <!-- Header / Hero Section -->
+    <header class="hero-bg h-screen flex flex-col items-center justify-center text-center text-white px-4">
+        <div class="mb-6 border-b-2 border-amber-400 pb-4">
+            <h2 class="text-2xl md:text-3xl tracking-widest uppercase opacity-90">מזמינים אתכם לחגוג איתנו</h2>
+        </div>
+        <h1 class="luxury-font text-6xl md:text-8xl mb-4">יובל של חוויות</h1>
+        <p class="text-xl md:text-3xl mb-8 max-w-2xl font-light">חוגגים יום הולדת 50 במסעדת השף "כרמים" באר שבע</p>
+        <div class="flex flex-col md:flex-row gap-4">
+            <a href="#menu" class="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-full text-lg transition duration-300">הצצה לתפריט</a>
+            <a href="#rsvp" class="bg-white hover:bg-stone-200 text-stone-900 px-8 py-3 rounded-full text-lg transition duration-300 font-bold">אישור הגעה</a>
+        </div>
+    </header>
+
+    <!-- Details Section -->
+    <section class="py-16 bg-white shadow-inner">
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-8 text-center">
+            <div class="p-6">
+                <div class="text-amber-600 text-4xl mb-4">📅</div>
+                <h3 class="text-xl font-bold mb-2 uppercase">מתי?</h3>
+                <p class="text-stone-600">יום חמישי, 15 באפריל 2024<br>התכנסות בשעה 20:30</p>
+            </div>
+            <div class="p-6 border-x border-stone-100">
+                <div class="text-amber-600 text-4xl mb-4">🍷</div>
+                <h3 class="text-xl font-bold mb-2 uppercase">איפה?</h3>
+                <p class="text-stone-600">מסעדת כרמים, באר שבע<br>דרך חברון 66</p>
+            </div>
+            <div class="p-6">
+                <div class="text-amber-600 text-4xl mb-4">✨</div>
+                <h3 class="text-xl font-bold mb-2 uppercase">הקוד הלבוש</h3>
+                <p class="text-stone-600">ערב אלגנטי וחגיגי</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 bg-stone-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="luxury-font text-5xl mb-4">התפריט שלנו</h2>
+                <div class="w-24 h-1 bg-amber-600 mx-auto"></div>
+            </div>
+
+            <!-- First Course -->
+            <div class="mb-20">
+                <h3 class="text-3xl luxury-font mb-8 text-center italic">פתיחה למרכז השולחן</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                        <img src="https://images.unsplash.com/photo-1510629954389-c1e0da47d414?auto=format&fit=crop&w=600&q=80" alt="קרפצ'יו" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl mb-2">קרפצ'יו פילה בקר</h4>
+                            <p class="text-stone-600 text-sm">שמן כמהין, בלסמי מצומצם, פרמז'ן ועלי רוקט טריים.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                        <img src="https://images.unsplash.com/photo-1540420753443-41ad5f220a11?auto=format&fit=crop&w=600&q=80" alt="סלט כרמים" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl mb-2">סלט כרמים</h4>
+                            <p class="text-stone-600 text-sm">לקט חסות, אגסים ביין, גבינה כחולה ואגוזי מלך מקורמלים.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                        <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=600&q=80" alt="לחם פרנה" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="font-bold text-xl mb-2">לחם פרנה לוהט</h4>
+                            <p class="text-stone-600 text-sm">נאפה בטאבון אבן, מוגש עם מטבל עגבניות, שום קלוי ושמן זית.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Course -->
+            <div class="mb-20">
+                <h3 class="text-3xl luxury-font mb-8 text-center italic">מנות עיקריות לבחירה</h3>
+                <div class="grid md:grid-cols-2 gap-10 max-w-4xl mx-auto">
+                    <div class="flex gap-4 items-start bg-white p-6 rounded-2xl shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1546241072-48010ad28c2c?auto=format&fit=crop&w=300&q=80" alt="אנטריקוט" class="w-32 h-32 rounded-lg object-cover">
+                        <div>
+                            <h4 class="font-bold text-xl mb-1">סטייק אנטריקוט פרימיום</h4>
+                            <p class="text-stone-600 text-sm">300 גרם נתח מיושן, פירה כמהין, ציר בקר מצומצם וירקות שורש.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start bg-white p-6 rounded-2xl shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=300&q=80" alt="לברק" class="w-32 h-32 rounded-lg object-cover">
+                        <div>
+                            <h4 class="font-bold text-xl mb-1">פילה לברק טרי</h4>
+                            <p class="text-stone-600 text-sm">צרוב על העור, קרם ארטישוק ירושלמי, אספרגוס ושמן לימון.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div>
+                <h3 class="text-3xl luxury-font mb-8 text-center italic">קינוחים מתוקים</h3>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="text-center w-full md:w-64">
+                        <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=400&q=80" alt="קינוח" class="w-full h-40 object-cover rounded-full mb-4 ring-4 ring-amber-100">
+                        <h4 class="font-bold">נמסיס שוקולד</h4>
+                        <p class="text-stone-500 text-xs">שוקולד ולרונה עשיר וגלידת וניל</p>
+                    </div>
+                    <div class="text-center w-full md:w-64">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=400&q=80" alt="קינוח" class="w-full h-40 object-cover rounded-full mb-4 ring-4 ring-amber-100">
+                        <h4 class="font-bold">פאי לימון מפורק</h4>
+                        <p class="text-stone-500 text-xs">קרם לימון, מרנג איטלקי ושטרויזל</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP Section -->
+    <section id="rsvp" class="py-24 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-4 max-w-lg relative z-10">
+            <div class="bg-stone-50 p-8 md:p-12 rounded-3xl shadow-2xl border border-stone-100">
+                <div class="text-center mb-8">
+                    <h2 class="luxury-font text-4xl mb-2">נשמח לראותכם!</h2>
+                    <p class="text-stone-500">אנא אשרו את השתתפותכם עד ה-01.04</p>
+                </div>
+                
+                <form id="rsvpForm" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-bold mb-2">שם מלא</label>
+                        <input type="text" required class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold mb-2">מספר אורחים</label>
+                        <select class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3+</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold mb-2">הערות (רגישויות, צמחונות וכו')</label>
+                        <textarea class="w-full px-4 py-3 rounded-lg border border-stone-300 focus:outline-none focus:ring-2 focus:ring-amber-500" rows="2"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-stone-900 hover:bg-black text-white py-4 rounded-lg font-bold text-lg transition duration-300 shadow-lg">
+                        אישור הגעה
+                    </button>
+                </form>
+                <div id="successMessage" class="hidden text-center text-green-600 font-bold mt-6 py-3 bg-green-50 rounded-lg">
+                    תודה רבה! אישורכם התקבל.
+                </div>
+            </div>
+        </div>
+        
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-amber-50 rounded-full -mr-32 -mt-32 blur-3xl opacity-50"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-stone-100 rounded-full -ml-32 -mb-32 blur-3xl opacity-50"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-10 bg-stone-900 text-stone-400 text-center">
+        <p class="luxury-font text-white text-xl mb-4">Cramim | Beer Sheva</p>
+        <p class="text-sm">נתראה בשמחות!</p>
+    </footer>
+
+    <script>
+        document.getElementById('rsvpForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMessage').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
